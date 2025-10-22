@@ -7,12 +7,12 @@
 
 .hover-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2) !important;
+  box-shadow: 0 8px 16px rgba(74, 103, 174, 0.2) !important;
 }
 
 /* Estilos para el encabezado */
 header {
-  background: linear-gradient(135deg, #8cd4e6 0%, #cf5364 100%) !important;
+  background: linear-gradient(135deg, #e1a9af 0%, #7a8acb 100%) !important;
 }
 
 /* Mejorar la apariencia de los botones */
