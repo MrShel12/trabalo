@@ -71,10 +71,10 @@ export class ProductsService {
         stock: 25,
       },
       {
-        nombre: 'Teclado Mecánico',
-        precio: 129.99,
-        imagen: 'https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=300&h=200&fit=crop',
-        descripcion: 'RGB con switches Cherry MX',
+        nombre: 'Tambito trabajador',
+        precio: 12222,
+        imagen: 'https://i.pinimg.com/736x/cb/68/27/cb682761da2133f3796c3e7d6d258f79.jpg',
+        descripcion: 'peruanito chambeador',
         disponible: true,
         stock: 15,
       },
@@ -100,7 +100,15 @@ export class ProductsService {
         imagen: 'https://images.unsplash.com/photo-1587826080692-f439cd0b70da?w=300&h=200&fit=crop',
         descripcion: '1080p con micrófono integrado',
         disponible: true,
-        stock: 20,
+        stock: 19,
+      },
+            {
+        nombre: 'MIIIKU PELUCHEEE',
+        precio: 250,
+        imagen: 'https://i.pinimg.com/736x/28/8f/41/288f41317f53467f94a4913dfc9f10cd.jpg',
+        descripcion: 'I THINKING IN MIKU MIKU OH I OH',
+        disponible: true,
+        stock: 2,
       },
     ];
 

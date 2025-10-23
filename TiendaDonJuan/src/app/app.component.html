@@ -125,18 +125,18 @@
         <!-- Total del carrito -->
         <div class="card-footer bg-light" *ngIf="!carritoVacio()">
           <div class="d-flex justify-content-between align-items-center">
-            <h5 class="mb-0">Total:</h5>
+            <h5 class="mb-0">cuanto vas a pagar papu:</h5>
             <h4 class="mb-0 text-success">
               ${{ calcularTotal() | number:'1.2-2' }}
             </h4>
           </div>
           
           <button class="btn btn-success w-100 mt-3">
-            <i class="bi bi-credit-card"></i> Proceder al Pago
+            <i class="bi bi-credit-card"></i> Pagar aca bien cute
           </button>
           
           <button class="btn btn-outline-danger w-100 mt-2" (click)="vaciarCarrito()">
-            <i class="bi bi-trash"></i> Vaciar Carrito
+            <i class="bi bi-trash"></i> Como soy pobre voy a retirar todo boton
           </button>
         </div>
       </div>
